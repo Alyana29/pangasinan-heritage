@@ -1,9 +1,9 @@
 # Pangasinan Heritage Digital Showcase
 
-**Student Name:** YOUR NAME
+**Student Name:** Bulosan, Alyana Gail
 **Selected Framework:** Next.js 14 (App Router), Static Site Generation
 
-**Live Website:** https://YOUR-USERNAME.github.io/pangasinan-heritage/
+**Live Website:** https://Alyana29.github.io/pangasinan-heritage/
 
 ## Run locally
     npm install
